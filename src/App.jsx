@@ -1,5 +1,6 @@
 import Salut from "./components/Salut";
 import Carte from "./components/Carte";
+import FicheMembre from "./components/FicheMembre";
 
 export default function App({}) {
     return(
@@ -12,6 +13,16 @@ export default function App({}) {
                 <Salut prenom={"Jane"} nom={"Doe"}/>
                 <Salut prenom={"John"} nom={"Doe"} ville={"Paris"} />
             </Carte>
+
+            <FicheMembre membre={
+                {
+                    prenom: "John", 
+                    nom: "Doe", 
+                    age: 30,
+                    ville: "Paris",
+                    email: "john.@doe.com"
+                }
+            } />
 
         </div>
     );
