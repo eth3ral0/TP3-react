@@ -1,4 +1,11 @@
+import Salut from "./components/Salut";
 
 export default function App({}) {
-    return <h1>Début du TP</h1>
+    return (
+        <div>
+            <Salut prenom="John" nom="Doe" />
+            <Salut prenom="John" nom="Doe" />
+        </div>
+            
+    )
 }
